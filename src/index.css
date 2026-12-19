@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dawn-50: #FBF5F1;
+  --color-dawn-100: #F4E4DC;
+  --color-dawn-200: #E8C5B8;
+  --color-dawn-300: #D4A5A5;
+  --color-dawn-400: #B88B82;
+
+  --color-pewter-100: #D9DCE2;
+  --color-pewter-200: #A8B5C7;
+  --color-pewter-300: #7C8FA8;
+  --color-pewter-400: #5E6B7E;
+  --color-pewter-500: #3D4654;
+
+  --color-ink-900: #0E1014;
+  --color-ink-800: #1A1D24;
+  --color-ink-700: #2A2F38;
+
+  --color-accent-cyan: #7DD3FC;
+  --color-accent-peach: #FFEFD5;
+  --color-accent-gold: #F0A858;
+
+  --font-display: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --tracking-tightest: -0.04em;
+
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-shiny-text: shiny-text 8s ease-in-out infinite;
+  --animate-appear-zoom: appear-zoom 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-sun-breathe: sun-breathe 14s ease-in-out infinite;
+  --animate-hero-drift: hero-drift 28s ease-in-out infinite alternate;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes shiny-text {
+  0%, 90%, 100% {
+    background-position: calc(-100% - 120px) 0;
+  }
+  30%, 60% {
+    background-position: calc(100% + 120px) 0;
+  }
+}
+
+@keyframes appear-zoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes sun-breathe {
+  0%, 100% {
+    opacity: 0.22;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    opacity: 0.36;
+    transform: scale(1.06) translate3d(1.5%, -1%, 0);
+  }
+}
+
+@keyframes hero-drift {
+  0% {
+    transform: scale(1.03) translate3d(-0.6%, 0%, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(0.6%, -0.4%, 0);
+  }
+}
+
+:root {
+  --brand: 24 44% 82%;
+  --ring-glow: 199 95% 74%;
+  --glass-bg: rgba(255, 255, 255, 0.56);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-shadow: 0 20px 50px -20px rgba(14, 16, 20, 0.16);
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: #FBF5F1;
+  color: #0E1014;
+  font-family: var(--font-sans);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #FBF5F1;
+  color: #0E1014;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-feature-settings: "liga", "calt", "dlig";
+}
+
+.display-1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.85rem, 5.2vw, 4.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-weight: 400;
+  text-wrap: balance;
+  font-feature-settings: "liga", "calt", "dlig";
+}
+
+.display-2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.2vw, 3.85rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+  text-wrap: balance;
+  font-feature-settings: "liga", "calt", "dlig";
+}
+
+.eyebrow-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #5E6B7E;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fixed 3D Ring Canvas Layer */
+.ring-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ring-canvas-interactive {
+  pointer-events: auto;
+  cursor: grab;
+}
+
+.ring-canvas-interactive:active {
+  cursor: grabbing;
+}
+
+/* Subtle horizontal fade mask for PressStrip marquee */
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* High-contrast hero image filter per Hero Video v2 spec */
+.hero-plate-filter {
+  filter: contrast(1.18) saturate(1.12) brightness(1.02);
+}
+
+/* Custom subtle editorial scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4E4DC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B88B82;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C8FA8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-hero-drift,
+  .animate-sun-breathe,
+  .animate-shiny-text {
+    animation: none !important;
+  }
+}

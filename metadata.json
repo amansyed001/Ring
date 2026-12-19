@@ -1,0 +1,6 @@
+{
+  "name": "AURA Ring 2",
+  "description": "Wellness inspired by nature. A precision smart ring engineered with aerospace titanium and nano-optical sensors for sleep, stress, and recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
