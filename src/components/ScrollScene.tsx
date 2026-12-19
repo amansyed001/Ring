@@ -575,7 +575,7 @@ export function ScrollScene({ finishId, active }: ScrollSceneProps) {
     <div
       ref={containerRef}
       className={`ring-canvas ${interactive ? 'ring-canvas-interactive' : ''}`}
-      aria-label="Interactive 3D AURA Ring 2 preview. Drag to rotate."
+      aria-label="Interactive 3D Hussayne Ring 2 preview. Drag to rotate."
     >
       <div ref={canvasHostRef} className="w-full h-full" />
       {webglFailed && (

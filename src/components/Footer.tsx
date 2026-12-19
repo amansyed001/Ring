@@ -20,7 +20,7 @@ export function Footer({ onNavigate, onOpenCheckout }: FooterProps) {
             >
               <AuraLogoMark className="h-6 w-6" />
               <span className="font-display text-2xl tracking-[0.16em]">
-                AURA
+                HUSSAYNE
               </span>
             </button>
             <p className="mt-5 max-w-[36ch] text-sm leading-relaxed text-[#A8B5C7]">
@@ -42,7 +42,7 @@ export function Footer({ onNavigate, onOpenCheckout }: FooterProps) {
                     onClick={onOpenCheckout}
                     className="cursor-pointer text-[#D9DCE2] transition-colors hover:text-[#FFEFD5]"
                   >
-                    AURA Ring 2
+                    Hussayne Ring 2
                   </button>
                 </li>
                 <li>
@@ -167,7 +167,7 @@ export function Footer({ onNavigate, onOpenCheckout }: FooterProps) {
 
         {/* Bottom Copyright & Social Row */}
         <div className="flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-[#7C8FA8] sm:flex-row sm:items-center">
-          <div>&copy; 2026 AURA Wellness Labs. All rights reserved.</div>
+          <div>&copy; 2026 Hussayne Wellness Labs. All rights reserved.</div>
           <div className="flex items-center gap-6">
             <a
               href="#top"

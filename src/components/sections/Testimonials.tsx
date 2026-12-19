@@ -31,7 +31,7 @@ const TESTIMONIALS: TestimonialItem[] = [
     role: 'Chief Operating Officer',
     location: 'LONDON, UK',
     quote:
-      'I sleep better now because AURA is honest with me in the morning. No theatrics, just a number that turns out to be right.',
+      'I sleep better now because Hussayne is honest with me in the morning. No theatrics, just a number that turns out to be right.',
     photo: ASSETS.heroPortrait,
     photoAlt: 'Portrait of Priya Nair in warm natural light',
     monogram: 'PN',

@@ -89,7 +89,7 @@ export function BuyNow({
             </div>
 
             <GlassButton size="md" variant="ink" onClick={onOpenCheckout}>
-              <span>Buy AURA</span>
+              <span>Buy Hussayne</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </GlassButton>
           </div>

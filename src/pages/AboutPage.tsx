@@ -23,7 +23,7 @@ const TIMELINE = [
   },
   {
     year: '2023',
-    title: 'AURA Ring 1 release',
+    title: 'Hussayne Ring 1 release',
     detail:
       'Shipped our inaugural titanium band to early runners, physicians, and designers across 28 countries with zero paid social advertising.',
   },
@@ -35,7 +35,7 @@ const TIMELINE = [
   },
   {
     year: '2026',
-    title: 'AURA Ring 2',
+    title: 'Hussayne Ring 2',
     detail:
       'Thinner comfort crown, seven-day battery density, 100m sapphire seal, and four finishes tuned to natural light.',
   },
@@ -45,7 +45,7 @@ const VALUES = [
   {
     num: '01',
     title: 'Quiet presence',
-    body: 'Technology belongs in the background of your day. AURA never buzzes, glows, or asks for your attention at dinner.',
+    body: 'Technology belongs in the background of your day. Hussayne never buzzes, glows, or asks for your attention at dinner.',
   },
   {
     num: '02',
@@ -76,12 +76,12 @@ export function AboutPage({ onOpenCheckout, onNavigate }: AboutPageProps) {
         </div>
 
         <div className="lg:col-span-6">
-          <div className="eyebrow-label">About AURA</div>
+          <div className="eyebrow-label">About Hussayne</div>
           <h1 className="display-1 mt-4 text-[#0E1014]">
             Built for the body you actually live in.
           </h1>
           <p className="mt-6 text-[15px] leading-[1.75] text-[#3D4654]">
-            We started AURA because the wearables industry kept selling noise.
+            We started Hussayne because the wearables industry kept selling noise.
             Pings, badges, streaks. We wanted the opposite: a single ring on
             your finger that quietly notices the things your body tells you, and
             only speaks when it matters.
@@ -94,7 +94,7 @@ export function AboutPage({ onOpenCheckout, onNavigate }: AboutPageProps) {
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-5">
             <GlassButton size="lg" variant="ink" onClick={onOpenCheckout}>
-              <span>Order AURA Ring 2</span>
+              <span>Order Hussayne Ring 2</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </GlassButton>
             <button

@@ -85,7 +85,7 @@ function createInteriorEngravingMap(): THREE.CanvasTexture {
     ctx.font = '500 18px "IBM Plex Mono", monospace';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.fillText('AURA   ·   GEN 2   ·   GR5 TITANIUM   ·   100M', 260, 64);
+    ctx.fillText('HUSSAYNE · GEN 2 · GR5 TI · 100M', 260, 64);
     ctx.fillText('CE   ·   FCC   ·   SIZE 9', 790, 64);
   }
   const tex = new THREE.CanvasTexture(canvas);

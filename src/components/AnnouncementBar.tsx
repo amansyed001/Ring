@@ -6,8 +6,8 @@ interface AnnouncementBarProps {
 }
 
 const MESSAGES = [
-  { tag: 'JUST LAUNCHED', text: 'AURA Ring 2 is here. Pre-orders shipping in 14 days.' },
-  { tag: 'LAUNCH OFFER', text: 'Save 15% on first 1,000 orders with code AURA15.' },
+  { tag: 'JUST LAUNCHED', text: 'Hussayne Ring 2 is here. Pre-orders shipping in 14 days.' },
+  { tag: 'LAUNCH OFFER', text: 'Save 15% on first 1,000 orders with code HUSSAYNE15.' },
   { tag: 'WORLDWIDE', text: 'Free shipping on every order, every country.' },
   { tag: 'LIMITED', text: 'First 500 buyers get a 30-day extended trial.' },
 ];

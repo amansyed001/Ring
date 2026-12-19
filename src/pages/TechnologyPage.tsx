@@ -73,7 +73,7 @@ export function TechnologyPage({ onOpenCheckout, onNavigate }: TechnologyPagePro
               A laboratory inside four millimeters.
             </h1>
             <p className="mt-6 max-w-[46ch] text-[15px] leading-[1.7] text-[#A8B5C7]">
-              Every AURA Ring 2 houses a custom-fabricated silicon sensor module
+              Every Hussayne Ring 2 houses a custom-fabricated silicon sensor module
               mated to a precision titanium band. No screens to illuminate your
               room. No bulky watch casing pressing against your wrist.
             </p>
@@ -96,7 +96,7 @@ export function TechnologyPage({ onOpenCheckout, onNavigate }: TechnologyPagePro
             <div className="relative overflow-hidden rounded-[26px] border border-white/12 bg-[#1A1D24]">
               <img
                 src={ASSETS.nanoChip}
-                alt="Macro photograph of the 4mm square AURA Ring 2 silicon optical sensor nano-chip"
+                alt="Macro photograph of the 4mm square Hussayne Ring 2 silicon optical sensor nano-chip"
                 referrerPolicy="no-referrer"
                 className="aspect-square w-full object-cover"
               />

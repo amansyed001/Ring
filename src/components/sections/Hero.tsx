@@ -16,7 +16,7 @@ interface HeroProps {
 const MINI_FEED = [
   {
     src: ASSETS.nanoChip,
-    alt: 'AURA Ring 2 4mm nano-optical sensor chip macro',
+    alt: 'Hussayne Ring 2 4mm nano-optical sensor chip macro',
     label: 'Chip',
     action: '/technology' as RoutePath,
   },
@@ -67,7 +67,7 @@ export function Hero({
         {/* Left column (col-span-5): Editorial proposition */}
         <div className="lg:col-span-5">
           <div className="mb-4 text-[11px] font-medium uppercase tracking-[0.26em] text-[#0E1014]/85">
-            Introducing AURA Ring 2
+            Introducing Hussayne Ring 2
           </div>
 
           <h1 className="display-1 text-[#0E1014]">
@@ -131,7 +131,7 @@ export function Hero({
               onClick={() => onNavigate('/', '#about')}
               className="cursor-pointer border-b border-[#0E1014]/40 pb-0.5 text-sm font-medium text-[#0E1014] transition-colors hover:border-[#0E1014] whitespace-nowrap shrink-0"
             >
-              Why AURA
+              Why Hussayne
             </button>
           </div>
         </div>
@@ -218,7 +218,7 @@ export function Hero({
                       </span>
                     </div>
                     <span className="text-xs text-[#FBF5F1]/90">
-                      50k+ wearing AURA
+                      50k+ wearing Hussayne
                     </span>
                   </div>
 

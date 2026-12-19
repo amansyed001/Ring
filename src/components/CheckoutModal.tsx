@@ -34,19 +34,19 @@ export function CheckoutModal({
 
   const activeFinish = RING_FINISHES.find((f) => f.id === finishId) ?? RING_FINISHES[0];
   const subtotal = BASE_PRICE + activeFinish.priceDelta;
-  const discount = appliedPromo === 'AURA15' ? Math.round(subtotal * 0.15) : 0;
+  const discount = appliedPromo === 'HUSSAYNE15' ? Math.round(subtotal * 0.15) : 0;
   const total = subtotal - discount;
 
   const applyPromo = () => {
     const code = promoInput.trim().toUpperCase();
-    if (code === 'AURA15') {
-      setAppliedPromo('AURA15');
+    if (code === 'HUSSAYNE15') {
+      setAppliedPromo('HUSSAYNE15');
       setPromoError('');
     } else if (code === '') {
-      setPromoError('Enter code AURA15 for 15% launch savings.');
+      setPromoError('Enter code HUSSAYNE15 for 15% launch savings.');
     } else {
       setAppliedPromo(null);
-      setPromoError('Code not recognized. Try AURA15.');
+      setPromoError('Code not recognized. Try HUSSAYNE15.');
     }
   };
 
@@ -84,7 +84,7 @@ export function CheckoutModal({
             <div>
               <div className="eyebrow-label">Pre-order reservation</div>
               <h2 id="checkout-title" className="font-display mt-1 text-3xl text-[#0E1014]">
-                AURA Ring 2
+                Hussayne Ring 2
               </h2>
             </div>
             <button
@@ -106,13 +106,13 @@ export function CheckoutModal({
                 Reservation confirmed
               </h3>
               <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-[#3D4654]">
-                We saved your {activeFinish.name} AURA Ring 2 (
+                We saved your {activeFinish.name} Hussayne Ring 2 (
                 {size === 'kit' ? 'free sizing kit first' : `Size ${size}`}) for{' '}
                 <span className="font-medium text-[#0E1014]">{email}</span>. Total at dispatch:{' '}
                 <span className="font-mono tabular-nums">${total}</span>.
               </p>
               <GlassButton size="md" variant="ink" onClick={resetAndClose} className="mt-8">
-                Return to AURA
+                Return to Hussayne
               </GlassButton>
             </div>
           ) : (
@@ -197,7 +197,7 @@ export function CheckoutModal({
                     type="text"
                     value={promoInput}
                     onChange={(e) => setPromoInput(e.target.value)}
-                    placeholder="AURA15"
+                    placeholder="HUSSAYNE15"
                     className="flex-1 rounded-xl border border-[#0E1014]/15 bg-white/85 px-3.5 py-2 text-xs text-[#0E1014] uppercase placeholder:normal-case placeholder:text-[#7C8FA8] focus:border-[#0E1014] focus:outline-none"
                   />
                   <button

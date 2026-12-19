@@ -10,12 +10,12 @@ interface SubscriptionPageProps {
 
 const FAQS = [
   {
-    q: 'Do I need a subscription to use AURA Ring 2?',
+    q: 'Do I need a subscription to use Hussayne Ring 2?',
     a: 'No. Every ring includes Basic membership at $0 forever, giving you daily Sleep, Readiness, and HRV scores along with automatic daytime stress tracking.',
   },
   {
     q: 'How does the complimentary sizing kit work?',
-    a: 'When you reserve AURA Ring 2, we ship a physical sizing kit at no cost before building your ring. Wear your preferred sizer for 24 hours, confirm your fit in the link provided, and we dispatch your titanium ring.',
+    a: 'When you reserve Hussayne Ring 2, we ship a physical sizing kit at no cost before building your ring. Wear your preferred sizer for 24 hours, confirm your fit in the link provided, and we dispatch your titanium ring.',
   },
   {
     q: 'Is my biometric data ever sold or shared?',
@@ -43,7 +43,7 @@ export function SubscriptionPage({ onOpenCheckout }: SubscriptionPageProps) {
             Your core signals stay yours.
           </h1>
           <p className="mt-5 text-[15px] leading-[1.7] text-[#3D4654]">
-            Every AURA Ring 2 unlocks essential daily scores with zero monthly
+            Every Hussayne Ring 2 unlocks essential daily scores with zero monthly
             fee. Upgrade only if you want longitudinal coaching and clinical
             export reports.
           </p>

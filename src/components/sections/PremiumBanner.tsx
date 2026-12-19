@@ -35,7 +35,7 @@ export function PremiumBanner({ onOpenCheckout, onNavigate }: PremiumBannerProps
         </h2>
         <div className="mt-8 flex flex-wrap items-center gap-5">
           <GlassButton size="lg" variant="light" onClick={onOpenCheckout}>
-            <span>Reserve AURA Ring 2</span>
+            <span>Reserve Hussayne Ring 2</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </GlassButton>
           <button
@@ -54,7 +54,7 @@ export function PremiumBanner({ onOpenCheckout, onNavigate }: PremiumBannerProps
           className="font-display font-light leading-none tracking-[0.22em] text-[#FBF5F1]/90"
           style={{ fontSize: 'clamp(3.2rem, 11vw, 9rem)' }}
         >
-          AURA
+          HUSSAYNE
         </div>
         <div className="pb-2 text-xs uppercase tracking-[0.24em] text-[#D9DCE2]/80">
           Ring 2 · Grade 5 Titanium · 100m

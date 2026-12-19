@@ -3,7 +3,7 @@ import { ASSETS } from '@/src/lib/assets';
 
 const BOX_ITEMS = [
   {
-    name: 'AURA Ring 2',
+    name: 'Hussayne Ring 2',
     detail: 'Grade 5 titanium band with recessed optical sensor bridge.',
   },
   {

@@ -160,7 +160,7 @@ export function Benefits() {
               &ldquo;Three numbers do more for daily decisions than thirty.&rdquo;
             </blockquote>
             <figcaption className="mt-4 text-[11px] font-medium uppercase tracking-[0.26em] text-[#5E6B7E]">
-              AURA Research, 2025
+              Hussayne Research, 2025
             </figcaption>
           </figure>
         </div>

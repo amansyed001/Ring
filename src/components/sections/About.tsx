@@ -33,7 +33,7 @@ export function About({ onNavigate }: AboutProps) {
                 Built for the body you actually live in.
               </h2>
               <p className="mt-6 text-[15px] leading-[1.7] text-[#3D4654]">
-                We started AURA because the wearables industry kept selling noise.
+                We started Hussayne because the wearables industry kept selling noise.
                 Pings, badges, streaks. We wanted the opposite: a single ring on
                 your finger that quietly notices the things your body tells you,
                 and only speaks when it matters.

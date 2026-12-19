@@ -214,7 +214,7 @@ export function Nav({ route, onNavigate, onOpenCheckout }: NavProps) {
             >
               <AuraLogoMark className="h-5 w-5" />
               <span className="font-display text-xl font-medium tracking-[0.14em] leading-none">
-                AURA
+                HUSSAYNE
               </span>
             </button>
 
@@ -254,7 +254,7 @@ export function Nav({ route, onNavigate, onOpenCheckout }: NavProps) {
             {/* Zone 3: Single Primary Action */}
             <div className="flex items-center shrink-0">
               <GlassButton size="sm" variant="ink" onClick={onOpenCheckout}>
-                Buy AURA
+                Buy Hussayne
               </GlassButton>
             </div>
           </header>
